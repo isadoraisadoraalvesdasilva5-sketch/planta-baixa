@@ -1,0 +1,72 @@
+/* Caixa principal da planta */
+.planta {
+  position: relative;
+  width: 600px;
+  height: 292px;
+}
+
+/* Aparência dos botões */
+.comodo {
+  position: absolute;
+  border: 2px solid blue;
+  color: black;
+  background-color: transparent;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+/* BANHEIRO */
+.banheiro {
+  left: 0px;
+  top: 0px;
+  width: 127px;
+  height: 157px;
+}
+
+/* CÔMODO */
+.quarto {
+  left: 127px;
+  top: 0px;
+  width: 210px;
+  height: 140px;
+}
+
+/* COPA */
+.copa {
+  left: 127px;
+  top: 140px;
+  width: 210px;
+  height: 152px;
+}
+
+/* ESCRITÓRIO */
+.escritorio {
+  left: 337px;
+  top: 0px;
+  width: 263px;
+  height: 140px;
+}
+
+/* SALA DE REUNIÃO */
+.sala-reuniao {
+  left: 337px;
+  top: 140px;
+  width: 263px;
+  height: 152px;
+}
+
+/* Informações escondidas */
+.info {
+  display: none;
+}
+
+/* Mostra informações ao clicar */
+.info:target {
+  display: block;
+}
+
+/* Efeito ao passar o mouse */
+.comodo:hover {
+  background-color: yellow;
+  opacity: 0.4;
+}
